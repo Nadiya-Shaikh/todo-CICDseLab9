@@ -9,6 +9,10 @@ import {
 
 describe("Todo App Tests", () => {
 
+    it("should demonstrate a failing test", () => {
+  assert.equal(2 + 2, 5);
+});
+
   it("should add a new task", () => {
     const result = addTodo([], "Study React");
 
